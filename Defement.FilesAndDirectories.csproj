@@ -12,6 +12,7 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Sleddie/Defement.FilesAndDirectories</RepositoryUrl>
+    <Description>Provides common functionality for interacting with files and directories.</Description>
     <PackageReleaseNotes># v1.0.0.0
 Initial release.</PackageReleaseNotes>
     <PackageTags>defement;io;file;catalog;directory</PackageTags>
