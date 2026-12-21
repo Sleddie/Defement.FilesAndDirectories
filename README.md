@@ -1,6 +1,6 @@
 # Defement.FilesAndDirectories
 
-A small .NET library for safely reading text files, including file and `FileInfo` overloads.
+Provides common functionality for interacting with files and directories.
 
 ### Usage
 
