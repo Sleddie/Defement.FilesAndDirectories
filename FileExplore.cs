@@ -1,4 +1,8 @@
-﻿using System;
+﻿#if NETCOREAPP3_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER
+#nullable enable
+#endif
+
+using System;
 using System.IO;
 using System.Text;
 
@@ -34,8 +38,13 @@ namespace Defement.FilesAndDirectories
             catch
             {
                 string fileName = Path.GetFileName(sourceFilePath);
-                string openPath =
-                    Path.Combine(AppContext.BaseDirectory, fileName);
+                string openPath = Path.Combine(
+#if NETCOREAPP || NETSTANDARD1_3_OR_GREATER || NET46_OR_GREATER
+                    AppContext.BaseDirectory,
+#else
+                    AppDomain.CurrentDomain.BaseDirectory,
+#endif
+                    fileName);
 
                 try
                 {
