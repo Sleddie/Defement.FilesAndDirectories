@@ -33,6 +33,8 @@ If reading the original file fails, the library attempts a temporary copy in the
 - .NET Framework 4.6.2
 - .NET Core 1.0
 - .NET Core 3.0
+- .NET 5.0
+- .NET 10.0
 
 ---
 
