@@ -28,6 +28,7 @@ If reading the original file fails, the library attempts a temporary copy in the
 - .NET Standard 1.3
 - .NET Standard 2.0
 - .NET Standard 2.1
+- .NET Framework 4.5
 - .NET Framework 4.6
 - .NET Framework 4.6.2
 - .NET Core 1.0
